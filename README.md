@@ -10,6 +10,14 @@
 
 A one-page A4 resume for MBA and PGDM students and graduates applying for placements and management roles. The name is centred in spaced capitals over a single contact line, with a ruler beneath. Education is set out as a table with one row per degree, so marks and years line up. Section titles sit in a pale navy band, and work experience, live projects and positions of responsibility follow. Set in a classic serif and a compact sans-serif, with no photo.
 
+## Who this is for
+
+A one-page A4 resume for MBA and PGDM students and graduates applying for placements and management roles.
+
+## Keywords
+
+Halden resume template, Halden resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
