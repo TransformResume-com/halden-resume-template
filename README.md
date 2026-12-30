@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/halden-resume-template?ref=github)
 
-![Halden Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c3f-e38b-764f-94e5-9af3bb0763b9/1797147321259.webp)
+![Halden Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c3f-e38b-764f-94e5-9af3bb0763b9/1798609326156.webp)
 
 [Download the sample PDF](halden-resume-template.pdf)
 
